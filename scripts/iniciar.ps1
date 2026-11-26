@@ -32,4 +32,4 @@ Paso "kubectl rollout status deployment/prometheus -n monitoring --timeout=180s"
 Paso "helm upgrade --install falco falcosecurity/falco -n falco --create-namespace --set driver.kind=modern_ebpf --set tty=true --wait"
 
 kubectl get pods -A
-"Listo. Para abrir la app: kubectl port-forward -n gestor-gastos svc/gestor-gastos-frontend 8080:8080"
+"Listo. Para abrir la app: kubectl port-forward -n gestor-gastos svc/gestor-gastos-frontend 8081:8080"

@@ -8,3 +8,5 @@ Los scripts están en la carpeta scripts/ y se ejecutan desde la raíz del repos
 4. `bash scripts/limpiar.sh`: desinstala la aplicación, Kyverno, Falco y el monitoreo, y borra sus namespaces. Para borrar también el clúster: `minikube delete`.
 
 Para abrir la aplicación: `kubectl port-forward -n gestor-gastos svc/gestor-gastos-frontend 8081:8080` y entrar a http://localhost:8081. Se usa el puerto 8081 porque Jenkins ocupa el 8080.
+
+El informe técnico final está en Reporte técnico final.
